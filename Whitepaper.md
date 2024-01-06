@@ -43,7 +43,7 @@ Contract Information:
 
 [$NGU Contract](https://explorer.alephium.org/addresses/29iBWdXaC94V2oe4pqV5AEM8H3JBDCXgZBStuig1QSvXh)
 
-[$NGU MultiSig](https://explorer.alephium.org/addresses/3faXfooE6LrtzU15Xdd9Bo84Uwi9GdYYwdKJTpBA89b8vHf7ssaVrLxnr7fjAwDz4YKZAbtgKP3Ry44KTqQfAtP6iVtmD9xyxdVKYsiqUjoTiTxrpvtXu2gb9Mrtn2XCu6rEsput1czjzvfKyNGr7PEYaopWdXNiDK76BK9WqjRj5pdCfghWy5UsUi9BuG6GAN1HoUH4PY21idQyvoa8dDDzVtU4ie)
+[$NGU Marketing & Development Fund](https://explorer.alephium.org/addresses/3faXfooE6LrtzU15Xdd9Bo84Uwi9GdYYwdKJTpBA89b8vHf7ssaVrLxnr7fjAwDz4YKZAbtgKP3Ry44KTqQfAtP6iVtmD9xyxdVKYsiqUjoTiTxrpvtXu2gb9Mrtn2XCu6rEsput1czjzvfKyNGr7PEYaopWdXNiDK76BK9WqjRj5pdCfghWy5UsUi9BuG6GAN1HoUH4PY21idQyvoa8dDDzVtU4ie)
 
 Official Links:
 
