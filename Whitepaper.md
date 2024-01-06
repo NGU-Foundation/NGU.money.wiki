@@ -40,7 +40,9 @@ Number Go Up ($NGU) is more than just a token; it's a community-driven platform 
 Contract Information:
 
 [$NGU LP Address](https://explorer.alephium.org/addresses/21nj6sBTtQfTwCErYAHF3CNBaDRAc1E1Q3aUCcbsuG8mu): 21nj6sBTtQfTwCErYAHF3CNBaDRAc1E1Q3aUCcbsuG8mu
+
 [$NGU Contract Address](https://explorer.alephium.org/addresses/29iBWdXaC94V2oe4pqV5AEM8H3JBDCXgZBStuig1QSvXh): 29iBWdXaC94V2oe4pqV5AEM8H3JBDCXgZBStuig1QSvXh
+
 [$NGU MultiSig Wallet Address](https://explorer.alephium.org/addresses/3faXfooE6LrtzU15Xdd9Bo84Uwi9GdYYwdKJTpBA89b8vHf7ssaVrLxnr7fjAwDz4YKZAbtgKP3Ry44KTqQfAtP6iVtmD9xyxdVKYsiqUjoTiTxrpvtXu2gb9Mrtn2XCu6rEsput1czjzvfKyNGr7PEYaopWdXNiDK76BK9WqjRj5pdCfghWy5UsUi9BuG6GAN1HoUH4PY21idQyvoa8dDDzVtU4ie): 3faXfooE6LrtzU15Xdd9Bo84Uwi9GdYYwdKJTpBA89b8vHf7ssaVrLxnr7fjAwDz4YKZAbtgKP3Ry44KTqQfAtP6iVtmD9xyxdVKYsiqUjoTiTxrpvtXu2gb9Mrtn2XCu6rEsput1czjzvfKyNGr7PEYaopWdXNiDK76BK9WqjRj5pdCfghWy5UsUi9BuG6GAN1HoUH4PY21idQyvoa8dDDzVtU4ie
 
 Official Links:
