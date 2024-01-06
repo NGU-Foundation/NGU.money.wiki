@@ -56,6 +56,8 @@ Premium LaaS Offerings:
 
 Future Plans:
 
+* Establish Charitable Giving Donation Pipeline
+
 * Enable Profile Stats and $NGU Analytics for [ngu.land](https://ngu.land)
 
 * Launch and Market [ngu.land](https://ngu.land) Platform; Will Host LaaS, DEX, Stats and Analytics, NFT Staking + $NGU Milestone Rewards and $NGU Mini-Games
