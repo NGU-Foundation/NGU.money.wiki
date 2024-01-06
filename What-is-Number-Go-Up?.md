@@ -15,3 +15,5 @@ Within a few weeks, and 62 donors later, the $NGU token was born. $NGU launched 
 $NGU demonstrates what the crypto community can do, how time zones can't keep frens apart, and just how important it is to build communities.
 
 Number Go Up, but the real treasure is the frens we make along the way.
+
+"Except the Lord build the house, they labour in vain that build it: except the Lord keep the city, the watchman waketh but in vain." Psalm 127:1
