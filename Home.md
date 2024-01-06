@@ -1,1 +1,1 @@
-Welcome to the Number Go Up wiki!
+Welcome to the [Number Go Up](https://ngu.money) wiki!
