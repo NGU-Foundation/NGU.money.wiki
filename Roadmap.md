@@ -2,7 +2,7 @@ Roadmap v1.0
 
 Upcoming Features and Developments:
 
-Enable $NGU DEX on [ngu.land](ngu.land)
+Enable $NGU DEX on [ngu.land](https://ngu.land)
 Enable $NGU Burn Contract on ngu.money
 Launch $NGU Staking on $AYIN DEX
 Enable Smart Contract for ngu-signals Sign-Ups on ngu.money
