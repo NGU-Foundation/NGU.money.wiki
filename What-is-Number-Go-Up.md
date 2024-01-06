@@ -13,4 +13,5 @@ Elvis reached out to Benjamin, a smart contract developer working on the front l
 Within a few weeks, and 62 donors later, the $NGU token was born. $NGU launched on Alephium on December 8th of 2023, imbued with equity, transparency and fairness for all. Within 24 hours of launch time, $NGU's starting market cap of $5,500 USD rose to $100K USD, and the rest is history.
 
 $NGU demonstrates what the crypto community can do, how time zones can't keep frens apart, and just how important it is to build communities.
+
 Number Go Up, but the real treasure is the frens we make along the way.
