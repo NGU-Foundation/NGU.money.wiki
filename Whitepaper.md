@@ -48,9 +48,13 @@ Contract Information:
 Official Links:
 
 [$NGU Website](https://ngu.money/)
+
 [$NGU Twitter](https://twitter.com/numbergoup_ngu)
+
 [$NGU Discord](https://discord.gg/ngu)
+
 [$ALPH Website](https://alephium.org/)
+
 [$AYIN Website](https://www.ayin.app/)
 
 Disclaimer: This whitepaper is for informational purposes only and does not constitute financial advice. Potential investors should conduct their own research and seek professional advice before making any investment decisions.
