@@ -4,17 +4,17 @@ Upcoming Features and Developments:
 
 Enable $NGU DEX on [ngu.land](https://ngu.land)
 
-Enable $NGU Burn Contract on ngu.money
+Enable $NGU Burn Contract on [ngu.money](https://ngu.money)
 
 Launch $NGU Staking on $AYIN DEX
 
-Enable Smart Contract for ngu-signals Sign-Ups on ngu.money
+Enable Smart Contract for ngu-signals Sign-Ups on [ngu.money](https://ngu.money)
 
-Launch New Sign-Ups for ngu-signals on ngu.money
+Launch New Sign-Ups for ngu-signals on [ngu.money](https://ngu.money)
 
-Activate ngu-signals DAPP for ngu.money
+Activate ngu-signals DAPP for [ngu.money](https://ngu.money)
 
-Activate Trade Battle Platform on ngu.money
+Activate Trade Battle Platform on [ngu.money](https://ngu.money)
 
 Enable Sign-Ups for Launchpad as a Service (LaaS) Prospects on [ngu.land](https://ngu.land)
 
