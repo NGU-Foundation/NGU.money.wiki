@@ -6,7 +6,7 @@ Number Go Up started with a crypto degen named Elvis. He posted an invite in the
 
 The new Number Grow Up server quickly grew into a grassroots community of professional crypto traders, cryptocurrency enthusiasts, and meme enjoyers who wanted a place to share their acquisition and trading strategies with one another. After many months of refinement to find the very best strategies, the community thought it wise to streamline their findings. Several high win rate crypto trading systems were then combined to form one single automated signals system; ngu-signals.
 
-After considering how to market the system, Elvis decided it was wise to start a Number Go Up ecosystem token called $NGU. The token would launch on a proof of work (PoW) blockchain; A layer 1 that was starting to make big waves in the defi space; Alephium.
+After considering how to best market the new community, Elvis decided it was wise to start a Number Go Up ecosystem token called $NGU. The token would launch on a proof of work (PoW) blockchain; A layer 1 that was starting to make big waves in the defi space; Alephium.
 
 Elvis reached out to Benjamin, a smart contract developer working on the front lines of Alephium's code, for help with $NGU's creation, and to ensure that $NGU would be as fairly launched as possible. 
 
