@@ -1,3 +1,3 @@
-Welcome to the [Number Go Up](https://ngu.money)
+Welcome to [Number Go Up](https://ngu.money)
 
 ![](https://avatars.githubusercontent.com/u/153866337?s=200&v=4)
