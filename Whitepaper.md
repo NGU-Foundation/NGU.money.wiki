@@ -53,6 +53,8 @@ Official Links:
 
 [$NGU Discord](https://discord.gg/ngu)
 
+[$NGU Telegram](https://t.me/numbergoup_ngu)
+
 [$ALPH Website](https://alephium.org/)
 
 [$AYIN Website](https://www.ayin.app/)
