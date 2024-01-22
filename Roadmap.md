@@ -22,7 +22,7 @@ LaaS Criteria for Prospective Projects:
 
 * Founder wishes to conduct a fair and equitable launch.
 
-* Founder agrees to Donee owned pool with no more than 10% reserved for a Marketing & Development Fund; Minimum one year lock for donees.
+* Founder agrees to Donee owned pool with no more than 7% reserved for a Marketing & Development Fund; Minimum one year lock for donees.
 
 * Founder agrees to Mutisig Marketing & Development Fund and source a minimum of 3 signors in which to manage the fund.
 
